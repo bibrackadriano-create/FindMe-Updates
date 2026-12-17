@@ -1,13 +1,10 @@
 {
-  "version": "1.17",
-  "versionCode": 18,
+  "version": "1.18",
+  "versionCode": 19,
   "changes": [
-    "Private Beta: neue geführte Willkommens-Vorstellung aller Funktionen",
-    "Verlauf, Fotos und Ton-Nachrichten löschen; alte Daten werden automatisch aufgeräumt",
-    "Geräte-Notizen, Offline-Warnung und Familien-Teilen auf Zeit",
-    "Beta-Feedback und Fehlerbericht ohne Standort",
-    "Größere Schrift/Knöpfe, Genauigkeit in Metern und Akku-Sparmodus",
-    "Schnellerer Start, kleinere Fotos und Neustart-Verhalten verbessert"
+    "Willkommens-Vorstellung bleibt stehen, bis du auf Weiter tippst",
+    "Kein automatisches Weiterspringen mehr zwischen den Funktionen",
+    "Weiter, Zurück, Überspringen und Los geht's bleiben wie bisher"
   ],
   "apkUrl": "https://raw.githubusercontent.com/bibrackadriano-create/FindMe-Updates/main/FindMe.apk"
 }
