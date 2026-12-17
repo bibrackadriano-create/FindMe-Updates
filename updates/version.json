@@ -1,10 +1,13 @@
 {
-  "version": "1.16",
-  "versionCode": 17,
+  "version": "1.17",
+  "versionCode": 18,
   "changes": [
-    "Foto: Rückkamera oder Frontkamera auswählen",
-    "Die Auswahl wird ans andere Gerät geschickt",
-    "Sichtbare Meldung auf dem Zielgerät bleibt"
+    "Private Beta: neue geführte Willkommens-Vorstellung aller Funktionen",
+    "Verlauf, Fotos und Ton-Nachrichten löschen; alte Daten werden automatisch aufgeräumt",
+    "Geräte-Notizen, Offline-Warnung und Familien-Teilen auf Zeit",
+    "Beta-Feedback und Fehlerbericht ohne Standort",
+    "Größere Schrift/Knöpfe, Genauigkeit in Metern und Akku-Sparmodus",
+    "Schnellerer Start, kleinere Fotos und Neustart-Verhalten verbessert"
   ],
   "apkUrl": "https://raw.githubusercontent.com/bibrackadriano-create/FindMe-Updates/main/FindMe.apk"
 }
