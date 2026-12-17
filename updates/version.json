@@ -1,13 +1,13 @@
 {
-  "version": "1.20",
-  "versionCode": 21,
+  "version": "1.21",
+  "versionCode": 22,
   "changes": [
-    "Foto und Sperren für dieses Gerät selbst repariert",
-    "Befehls-Status ehrlich: gesendet, angekommen, ausgeführt, abgelehnt oder verfallen",
-    "Ersteinrichtung, vollständige Berechtigungs-Liste und Beta-Grenzen in der App",
-    "Offline-Warnung prüft jetzt wirklich regelmäßig; Update-Prüfung ohne Zwischenspeicher-Falle",
-    "Wichtig: Neue Firestore-Regeln in Firebase veröffentlichen (Anleitung)"
+    "Klingeln und Befehle kommen zuverlässiger an: Listener wird bei jedem Lebenszeichen geprüft und neu gestartet",
+    "Befehls-Alter über Serverzeit statt Handy-Uhr; Uhrzeit-Abweichung wird erklärt",
+    "Geräte-Notiz wird nicht mehr von Statusmeldungen überdeckt oder ersetzt",
+    "Entwickler-Diagnose für Befehls-Listener ohne Standort und ohne Codes",
+    "Benachrichtigung bei neuer Version: Prüfung beim Start und etwa alle 6 Stunden, abschaltbar"
   ],
   "apkUrl": "https://raw.githubusercontent.com/bibrackadriano-create/FindMe-Updates/main/FindMe.apk",
-  "sha256": "663d99776f88259e2a112bd12058a44d7d6d2b2bdba0fccfbdbc6a161effc5a8"
+  "sha256": "4d42e5061d37ed370a2404dae5504d8abcb5041b035ff49530d06d243876d21b"
 }
