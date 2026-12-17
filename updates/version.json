@@ -1,10 +1,13 @@
 {
-  "version": "1.18",
-  "versionCode": 19,
+  "version": "1.20",
+  "versionCode": 21,
   "changes": [
-    "Willkommens-Vorstellung bleibt stehen, bis du auf Weiter tippst",
-    "Kein automatisches Weiterspringen mehr zwischen den Funktionen",
-    "Weiter, Zurück, Überspringen und Los geht's bleiben wie bisher"
+    "Foto und Sperren für dieses Gerät selbst repariert",
+    "Befehls-Status ehrlich: gesendet, angekommen, ausgeführt, abgelehnt oder verfallen",
+    "Ersteinrichtung, vollständige Berechtigungs-Liste und Beta-Grenzen in der App",
+    "Offline-Warnung prüft jetzt wirklich regelmäßig; Update-Prüfung ohne Zwischenspeicher-Falle",
+    "Wichtig: Neue Firestore-Regeln in Firebase veröffentlichen (Anleitung)"
   ],
-  "apkUrl": "https://raw.githubusercontent.com/bibrackadriano-create/FindMe-Updates/main/FindMe.apk"
+  "apkUrl": "https://raw.githubusercontent.com/bibrackadriano-create/FindMe-Updates/main/FindMe.apk",
+  "sha256": "663d99776f88259e2a112bd12058a44d7d6d2b2bdba0fccfbdbc6a161effc5a8"
 }
