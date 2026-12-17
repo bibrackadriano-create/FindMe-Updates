@@ -1,0 +1,10 @@
+{
+  "version": "1.14",
+  "versionCode": 15,
+  "changes": [
+    "Updates laufen jetzt über GitHub",
+    "In den Einstellungen oben nach Updates suchen",
+    "Neue Versionen direkt in der App herunterladen"
+  ],
+  "apkUrl": "https://raw.githubusercontent.com/bibrackadriano-create/FindMe-Updates/main/FindMe.apk"
+}
