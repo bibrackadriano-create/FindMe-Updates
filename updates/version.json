@@ -1,11 +1,10 @@
 {
-  "version": "1.15",
-  "versionCode": 16,
+  "version": "1.16",
+  "versionCode": 17,
   "changes": [
-    "Standort-Ortung auf beiden Geräten repariert",
-    "Letzter bekannter Standort bleibt mit Zeitangabe sichtbar",
-    "Geräte bleiben online, auch wenn sie still drinnen liegen",
-    "Klare Hinweise, welche Standort-Einstellung noch fehlt"
+    "Foto: Rückkamera oder Frontkamera auswählen",
+    "Die Auswahl wird ans andere Gerät geschickt",
+    "Sichtbare Meldung auf dem Zielgerät bleibt"
   ],
   "apkUrl": "https://raw.githubusercontent.com/bibrackadriano-create/FindMe-Updates/main/FindMe.apk"
 }
