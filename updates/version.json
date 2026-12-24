@@ -1,13 +1,11 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/bibrackadriano-create/FindMe-Updates/main/FindMe.apk",
   "changes": [
-    "Discord-Knopf repariert, Link kopieren als Fallback",
-    "Willkommen und Entsperren weicher, kein Poppen",
-    "Oben kein harter Rand, Hintergrund läuft durch",
-    "Übersichtlichere Kacheln, Verlauf kompakt aufklappen",
-    "Aktualisieren-Knopf endet exakt in Ausgangsposition"
+    "Oben überlappt nichts mehr mit Uhrzeit und Akku",
+    "Willkommensanimation überlappt nicht mehr und läuft weicher",
+    "Hintergrund läuft oben ohne harten Rand durch"
   ],
-  "sha256": "5eb0a4d45e7a2d860fface8c72f0465557f57b1d9f091bc455a21a19810940b7",
-  "version": "2.21",
-  "versionCode": 45
+  "sha256": "e9534fa5c37d8affbb55e9f2548a263796eaec9b9da9daa91d129f1d0224b977",
+  "version": "2.22",
+  "versionCode": 46
 }
