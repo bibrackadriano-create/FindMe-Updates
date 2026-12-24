@@ -1,1 +1,13 @@
-{"apkUrl": "https://raw.githubusercontent.com/bibrackadriano-create/FindMe-Updates/main/FindMe.apk", "changes": ["Rollback: altes Design wie in 2.17 ist zurück", "Farbpalette und Layout anpassen bleiben", "Anmeldung und Daten bleiben erhalten"], "sha256": "205cfc6f5d5ca2687ea40a78c6526c5c0ce068cbc888be02171f107d21eab48d", "version": "2.19", "versionCode": 43}
+{
+  "apkUrl": "https://raw.githubusercontent.com/bibrackadriano-create/FindMe-Updates/main/FindMe.apk",
+  "changes": [
+    "Mehr Ordnung in den Einstellungen",
+    "Beta-Designs Neu, Klar und Liquid Glass, Farbpalette bleibt",
+    "Geräte-Check, Akku-Übersicht und Offline-Erklärung",
+    "Discord-Knopf und neue Warnungen",
+    "Update-Benachrichtigung geprüft"
+  ],
+  "sha256": "98e823120744b3bed710aa15b8e3c01544c21055d14f12d3cd0471c0d4f0e275",
+  "version": "2.20",
+  "versionCode": 44
+}
