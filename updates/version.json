@@ -1,13 +1,13 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/bibrackadriano-create/FindMe-Updates/main/FindMe.apk",
   "changes": [
-    "Mehr Ordnung in den Einstellungen",
-    "Beta-Designs Neu, Klar und Liquid Glass, Farbpalette bleibt",
-    "Geräte-Check, Akku-Übersicht und Offline-Erklärung",
-    "Discord-Knopf und neue Warnungen",
-    "Update-Benachrichtigung geprüft"
+    "Discord-Knopf repariert, Link kopieren als Fallback",
+    "Willkommen und Entsperren weicher, kein Poppen",
+    "Oben kein harter Rand, Hintergrund läuft durch",
+    "Übersichtlichere Kacheln, Verlauf kompakt aufklappen",
+    "Aktualisieren-Knopf endet exakt in Ausgangsposition"
   ],
-  "sha256": "98e823120744b3bed710aa15b8e3c01544c21055d14f12d3cd0471c0d4f0e275",
-  "version": "2.20",
-  "versionCode": 44
+  "sha256": "5eb0a4d45e7a2d860fface8c72f0465557f57b1d9f091bc455a21a19810940b7",
+  "version": "2.21",
+  "versionCode": 45
 }
