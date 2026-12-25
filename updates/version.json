@@ -1,11 +1,11 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/bibrackadriano-create/FindMe-Updates/main/FindMe.apk",
   "changes": [
-    "Passwort vergessen auf dem Sperrbildschirm",
-    "Mail-Link kommt automatisch an deine Konto-Mail, kein Zahlen-Code",
-    "Link auf demselben Handy öffnen und neues App-Passwort setzen"
+    "Familien-Code bleibt beim Besitzer sichtbar und blitzt nicht mehr nur kurz auf",
+    "Ladezustand wird ehrlich angezeigt, Mitglieder sehen weiterhin keinen Code",
+    "Beitrittsfehler klarer: falscher Code, abgelaufen, keine Berechtigung oder Netzwerk"
   ],
-  "sha256": "18422fbb62ff57ab68890f00ed9db0cfaafaa220044c0ce4fefc47c3ddc78a64",
-  "version": "2.23",
-  "versionCode": 47
+  "sha256": "354bba1611708ea188655c495d314086f8b88d4096ebbe797087e789170c172a",
+  "version": "2.24",
+  "versionCode": 48
 }
