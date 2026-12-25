@@ -1,12 +1,11 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/bibrackadriano-create/FindMe-Updates/main/FindMe.apk",
   "changes": [
-    "Familien-Code bleibt beim Besitzer dauerhaft sichtbar und blitzt nicht mehr nur kurz auf",
-    "Aktualisieren, Tabwechsel und Fehler loeschen den Code nicht mehr",
-    "Krasse Animationen beim Update suchen, finden und herunterladen",
-    "Diagnose ohne Code und ohne E-Mail"
+    "Update-Icon im Ring vollstaendig rund, keine Ecken mehr",
+    "Manuelle Update-Pruefung zeigt 1-2 Sekunden die Such-Animation, dann erst das Ergebnis",
+    "Familien-Code bleibt beim Besitzer dauerhaft sichtbar"
   ],
-  "sha256": "5e80cdb7b0ce67d14f5269d6bac3fe323490563a2ff2e5f7eb9162891aa12ad0",
-  "version": "2.25",
-  "versionCode": 49
+  "sha256": "ff790a9ad02843b5c1a4f92529482b4baeed40a341147b539fec4b7cebfab8fc",
+  "version": "2.26",
+  "versionCode": 50
 }
