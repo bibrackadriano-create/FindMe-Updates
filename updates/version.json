@@ -3,9 +3,10 @@
   "changes": [
     "Familien-Code bleibt beim Besitzer dauerhaft sichtbar und blitzt nicht mehr nur kurz auf",
     "Aktualisieren, Tabwechsel und Fehler loeschen den Code nicht mehr",
+    "Krasse Animationen beim Update suchen, finden und herunterladen",
     "Diagnose ohne Code und ohne E-Mail"
   ],
-  "sha256": "824a4d61a997e9b6491ae960117ca26e43d453ab95b1791d01beaabb8b14c96d",
+  "sha256": "5e80cdb7b0ce67d14f5269d6bac3fe323490563a2ff2e5f7eb9162891aa12ad0",
   "version": "2.25",
   "versionCode": 49
 }
