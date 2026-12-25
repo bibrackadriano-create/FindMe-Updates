@@ -1,11 +1,11 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/bibrackadriano-create/FindMe-Updates/main/FindMe.apk",
   "changes": [
-    "Familien-Code bleibt beim Besitzer sichtbar und blitzt nicht mehr nur kurz auf",
-    "Ladezustand wird ehrlich angezeigt, Mitglieder sehen weiterhin keinen Code",
-    "Beitrittsfehler klarer: falscher Code, abgelaufen, keine Berechtigung oder Netzwerk"
+    "Familien-Code bleibt beim Besitzer dauerhaft sichtbar und blitzt nicht mehr nur kurz auf",
+    "Aktualisieren, Tabwechsel und Fehler loeschen den Code nicht mehr",
+    "Diagnose ohne Code und ohne E-Mail"
   ],
-  "sha256": "354bba1611708ea188655c495d314086f8b88d4096ebbe797087e789170c172a",
-  "version": "2.24",
-  "versionCode": 48
+  "sha256": "824a4d61a997e9b6491ae960117ca26e43d453ab95b1791d01beaabb8b14c96d",
+  "version": "2.25",
+  "versionCode": 49
 }
