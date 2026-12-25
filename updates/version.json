@@ -1,12 +1,12 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/bibrackadriano-create/FindMe-Updates/main/FindMe.apk",
   "changes": [
-    "Kein leuchtendes Viereck mehr um den Update-Ring, keine Ecken und keine Kanten",
-    "Ring und Icon rund, Hintergrund transparent, kein Glow/Schatten/Filter",
-    "Manuelle Update-Pruefung zeigt weiter 1-2 Sekunden die Such-Animation",
-    "Familien-Code bleibt beim Besitzer dauerhaft sichtbar"
+    "Großer Fix: Design Neu hell und lesbar, Verlauf ohne Fehlertext",
+    "Familie, Beta-Zugang, Warnungen, Geräte-Check und Widget ehrlicher und sicherer",
+    "Längerer Entwickler-Code und stärkere App-Sperre, bitte neu einrichten",
+    "Update, Abmelden, Konto-Wechsel und Standort-Frische repariert"
   ],
-  "sha256": "28203ebd55af6d9242623fc400c2669b5c75bf885624fe87127b1771f1f6e96b",
-  "version": "2.27",
-  "versionCode": 51
+  "sha256": "ccf5f9f556d8fb2f999c0a1c51ea229211c39c7307a7ddc1ae3df4e7fc192ba9",
+  "version": "2.28",
+  "versionCode": 52
 }
