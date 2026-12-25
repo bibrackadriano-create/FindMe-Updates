@@ -1,11 +1,11 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/bibrackadriano-create/FindMe-Updates/main/FindMe.apk",
   "changes": [
-    "Oben überlappt nichts mehr mit Uhrzeit und Akku",
-    "Willkommensanimation überlappt nicht mehr und läuft weicher",
-    "Hintergrund läuft oben ohne harten Rand durch"
+    "Passwort vergessen auf dem Sperrbildschirm",
+    "Mail-Link kommt automatisch an deine Konto-Mail, kein Zahlen-Code",
+    "Link auf demselben Handy öffnen und neues App-Passwort setzen"
   ],
-  "sha256": "e9534fa5c37d8affbb55e9f2548a263796eaec9b9da9daa91d129f1d0224b977",
-  "version": "2.22",
-  "versionCode": 46
+  "sha256": "18422fbb62ff57ab68890f00ed9db0cfaafaa220044c0ce4fefc47c3ddc78a64",
+  "version": "2.23",
+  "versionCode": 47
 }
