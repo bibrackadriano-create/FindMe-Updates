@@ -1,0 +1,11 @@
+{
+  "version": "1.0",
+  "versionCode": 1,
+  "apkUrl": "https://raw.githubusercontent.com/bibrackadriano-create/FindMe-Updates/main/budget-planer/Budget-Planer.apk",
+  "sha256": "6cd3983584d60310ee668682f1b939b962b2faa91863b5f56b86b6b1745ad904",
+  "changes": [
+    "Vollständige neue Budget-Planer-App aus Kakeibo OS: Budget, Buchungen, Abos und Fixkosten, Sparziele, Einkaufsliste",
+    "Benachrichtigungen bei Abbuchungen, Fälligkeiten, Budget-Grenzen, Sparzielen und Monatsabschluss",
+    "Update-Button wie bei FindMe, PIN/Fingerabdruck-Sperre, Widget, Backup Export/Import"
+  ]
+}
