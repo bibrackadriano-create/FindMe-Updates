@@ -1,11 +1,12 @@
 {
-  "version": "1.1",
-  "versionCode": 2,
+  "version": "1.2",
+  "versionCode": 3,
   "apkUrl": "https://raw.githubusercontent.com/bibrackadriano-create/FindMe-Updates/main/budget-planer/Budget-Planer.apk",
-  "sha256": "93d7a18e1f43a1f0309fa99f243071338d2e117d2811eb34b78b7445cd0cb6be",
+  "sha256": "2763dbae95e31165fe2eee8616338e9c4721870b5799ca0417282b38cf4a5522",
   "changes": [
-    "Keine grauen Android-Standard-Menüs mehr: Kategorie, Filter, Fälligkeit und Einkauf als dunkle Auswahl-Kacheln mit runden Icons",
-    "Datum als eigener Kalender, Benachrichtigungs-Zeit als eigene Kacheln",
+    "20 neue Funktionen: 4 Widgets, Beleg-Foto, eigene Kategorien, Monatsvergleich, Prognose, Tageslimit",
+    "Schulden & Verliehen, Wunschliste, Abo-Jahreskosten, Kündigungserinnerung, Budget-Vorlagen",
+    "Mehrere Konten, Überweisungen, Monatsbericht als CSV/PDF, erweiterte Suche, Erfolge & Streak",
     "Deine eingetragenen Daten bleiben erhalten"
   ]
 }
