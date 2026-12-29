@@ -1,12 +1,12 @@
 {
-  "version": "1.2",
-  "versionCode": 3,
+  "version": "1.3",
+  "versionCode": 4,
   "apkUrl": "https://raw.githubusercontent.com/bibrackadriano-create/FindMe-Updates/main/budget-planer/Budget-Planer.apk",
-  "sha256": "2763dbae95e31165fe2eee8616338e9c4721870b5799ca0417282b38cf4a5522",
+  "sha256": "2f29512a08ceb5d214e01e0b2e6605d51eb4ed5a21c96c6994a3012ffc02732f",
   "changes": [
-    "20 neue Funktionen: 4 Widgets, Beleg-Foto, eigene Kategorien, Monatsvergleich, Prognose, Tageslimit",
-    "Schulden & Verliehen, Wunschliste, Abo-Jahreskosten, Kündigungserinnerung, Budget-Vorlagen",
-    "Mehrere Konten, Überweisungen, Monatsbericht als CSV/PDF, erweiterte Suche, Erfolge & Streak",
-    "Deine eingetragenen Daten bleiben erhalten"
+    "Start viel übersichtlicher: wichtigste Zahlen zuerst, Schnellaktionen anpassbar, Budget-Ampel",
+    "Neu: Monats-Checkliste und Notiz, Spar-Automatik bei Einnahmen, Warnung bei ungewöhnlich hohen Ausgaben",
+    "Neu: Jahresübersicht, wiederkehrende Einnahmen klarer, Einstellungen-Suche",
+    "Viele Fehler behoben, Design ruhiger und flüssiger. Deine Daten bleiben erhalten"
   ]
 }
