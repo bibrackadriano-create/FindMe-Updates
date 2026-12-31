@@ -1,12 +1,13 @@
 {
-  "version": "1.5",
-  "versionCode": 6,
+  "version": "1.6",
+  "versionCode": 7,
   "apkUrl": "https://raw.githubusercontent.com/bibrackadriano-create/FindMe-Updates/main/budget-planer/Budget-Planer.apk",
-  "sha256": "d32ca8fae6538950e5b91ea43c4d480a2777b8a0da16a48dc371e0fc209e7195",
+  "sha256": "68ed8b6768ee1f33cfb9129db3a403201fec13ad059a0343cffe3af671461aae",
   "changes": [
-    "Fix: Viele „Farbe gespeichert“-Meldungen übereinander sind behoben",
-    "Nur noch eine kurze Meldung gleichzeitig, kein Stapeln mehr",
-    "Farbpalette meldet sich nur bei deiner eigenen Farbwahl",
+    "Keine Popups mehr in der App – auch nicht „Farbe gespeichert“ oder „Ausgabe eingetragen“",
+    "Feedback dezent an Karte, Haken und Knopf. Wichtige Hinweise ruhig in der Seite",
+    "Neues Update: Android-Benachrichtigung außerhalb der App, Tippen öffnet den Update-Bereich",
+    "Update-Prüfung alle 6 Stunden im Hintergrund, beim Start und nach Neustart",
     "E-Mail-Vorschläge nur nach Bestätigung. Deine Daten bleiben erhalten"
   ]
 }
