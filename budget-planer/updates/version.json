@@ -1,12 +1,12 @@
 {
-  "version": "1.3",
-  "versionCode": 4,
+  "version": "1.4",
+  "versionCode": 5,
   "apkUrl": "https://raw.githubusercontent.com/bibrackadriano-create/FindMe-Updates/main/budget-planer/Budget-Planer.apk",
-  "sha256": "2f29512a08ceb5d214e01e0b2e6605d51eb4ed5a21c96c6994a3012ffc02732f",
+  "sha256": "f081b99707aa1007541c0c0849f0457b626fb5c65468d73d3f8b027fd8bc3fa7",
   "changes": [
-    "Start viel übersichtlicher: wichtigste Zahlen zuerst, Schnellaktionen anpassbar, Budget-Ampel",
-    "Neu: Monats-Checkliste und Notiz, Spar-Automatik bei Einnahmen, Warnung bei ungewöhnlich hohen Ausgaben",
-    "Neu: Jahresübersicht, wiederkehrende Einnahmen klarer, Einstellungen-Suche",
-    "Viele Fehler behoben, Design ruhiger und flüssiger. Deine Daten bleiben erhalten"
+    "Neu: E-Mail-Vorschläge – Plüschi trägt Ausgaben aus deinen Mails ein, aber nur nach deiner Bestätigung",
+    "Neu: Manuell aktualisieren mit Ring-Animation wie bei FindMe, Verlauf und Benachrichtigung",
+    "Neu: Was-ist-neu-Animation, Ladebildschirm, App-Check und Farbpalette",
+    "Erstattete Käufe zählen als 0 €. Deine Daten bleiben erhalten"
   ]
 }
