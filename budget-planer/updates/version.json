@@ -1,12 +1,12 @@
 {
-  "version": "1.4",
-  "versionCode": 5,
+  "version": "1.5",
+  "versionCode": 6,
   "apkUrl": "https://raw.githubusercontent.com/bibrackadriano-create/FindMe-Updates/main/budget-planer/Budget-Planer.apk",
-  "sha256": "f081b99707aa1007541c0c0849f0457b626fb5c65468d73d3f8b027fd8bc3fa7",
+  "sha256": "d32ca8fae6538950e5b91ea43c4d480a2777b8a0da16a48dc371e0fc209e7195",
   "changes": [
-    "Neu: E-Mail-Vorschläge – Plüschi trägt Ausgaben aus deinen Mails ein, aber nur nach deiner Bestätigung",
-    "Neu: Manuell aktualisieren mit Ring-Animation wie bei FindMe, Verlauf und Benachrichtigung",
-    "Neu: Was-ist-neu-Animation, Ladebildschirm, App-Check und Farbpalette",
-    "Erstattete Käufe zählen als 0 €. Deine Daten bleiben erhalten"
+    "Fix: Viele „Farbe gespeichert“-Meldungen übereinander sind behoben",
+    "Nur noch eine kurze Meldung gleichzeitig, kein Stapeln mehr",
+    "Farbpalette meldet sich nur bei deiner eigenen Farbwahl",
+    "E-Mail-Vorschläge nur nach Bestätigung. Deine Daten bleiben erhalten"
   ]
 }
