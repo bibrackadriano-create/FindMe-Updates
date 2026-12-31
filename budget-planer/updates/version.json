@@ -1,13 +1,14 @@
 {
-  "version": "1.6",
-  "versionCode": 7,
+  "version": "1.7",
+  "versionCode": 8,
   "apkUrl": "https://raw.githubusercontent.com/bibrackadriano-create/FindMe-Updates/main/budget-planer/Budget-Planer.apk",
-  "sha256": "68ed8b6768ee1f33cfb9129db3a403201fec13ad059a0343cffe3af671461aae",
+  "sha256": "4142f3ba86147330826a767c102e10b5d3847a68a7b95f7d47901eddc1a98035",
   "changes": [
-    "Keine Popups mehr in der App – auch nicht „Farbe gespeichert“ oder „Ausgabe eingetragen“",
-    "Feedback dezent an Karte, Haken und Knopf. Wichtige Hinweise ruhig in der Seite",
-    "Neues Update: Android-Benachrichtigung außerhalb der App, Tippen öffnet den Update-Bereich",
-    "Update-Prüfung alle 6 Stunden im Hintergrund, beim Start und nach Neustart",
-    "E-Mail-Vorschläge nur nach Bestätigung. Deine Daten bleiben erhalten"
+    "Monatsabschluss, Prognose, Trend, Kalender, Top 5 und Abo-Alarm",
+    "Kategorie erkennen, Abos vorschlagen, Spar-Ring, Challenge und Notfall-Puffer",
+    "Sparkassen-Kontoauszug CSV/PDF: Vorschläge nur nach Bestätigung, keine Doppelten",
+    "Jeden Monat ruhige Frage zum Kontoauszug, kein Popup, keine Bank-Verbindung",
+    "Bericht als Bild/PDF, Sprache bestätigen, Standort nur mit Erlaubnis",
+    "Deine Daten bleiben erhalten"
   ]
 }
