@@ -1,0 +1,10 @@
+{
+  "version": "1.0",
+  "versionCode": 1,
+  "apkUrl": "https://raw.githubusercontent.com/bibrackadriano-create/FindMe-Updates/main/ueberraschung/Ueberraschung.apk",
+  "sha256": "4a8943e6b9c5463aa1e819c6805989d6032ce9749c5c98f8620cb4f1c259ffb5",
+  "changes": [
+    "Erste Version",
+    "Deine Daten bleiben auf deinem Handy"
+  ]
+}
