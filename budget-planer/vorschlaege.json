@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-31",
+  "proposals": [
+    {
+      "id": "steam-wallpaper-engine-2026-12-30",
+      "title": "Wallpaper Engine",
+      "amount": 399,
+      "date": "2026-12-30",
+      "category": "Freizeit",
+      "source": "Steam · E-Mail",
+      "note": "Steam-Kauf"
+    },
+    {
+      "id": "steam-nfs-heat-2026-12-30",
+      "title": "Need for Speed Heat Deluxe Edition",
+      "amount": 349,
+      "date": "2026-12-30",
+      "category": "Freizeit",
+      "source": "Steam · E-Mail",
+      "note": "Steam-Kauf"
+    },
+    {
+      "id": "steam-ets2-going-east-2026-12-30",
+      "title": "Euro Truck Simulator 2 – Going East!",
+      "amount": 499,
+      "date": "2026-12-30",
+      "category": "Freizeit",
+      "source": "Steam · E-Mail",
+      "note": "Steam-Kauf"
+    },
+    {
+      "id": "tiktok-ugreen-kabel-2026-12-31",
+      "title": "UGREEN USB-C-Kabel (2 Meter)",
+      "amount": 1498,
+      "date": "2026-12-31",
+      "category": "Shopping",
+      "source": "TikTok Shop · E-Mail",
+      "note": "Bestellung bestätigt, Lieferung voraussichtlich 3.–7. Januar"
+    },
+    {
+      "id": "steam-ets2-coaches-2026-12-31",
+      "title": "Euro Truck Simulator 2 – Coaches",
+      "amount": 1499,
+      "date": "2026-12-31",
+      "category": "Freizeit",
+      "source": "Steam · E-Mail",
+      "note": "Kauf wurde erstattet – zählt als 0 €",
+      "refunded": true
+    }
+  ]
+}
